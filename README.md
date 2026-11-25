@@ -22,7 +22,7 @@
 
 ---
 
-TASQ is a browser quiz for people learning or brushing up on **AI and machine-learning fundamentals**. You get a 50-question test with a ticking clock, a lives system, a game-show presenter and three lifelines (50:50, Phone a Friend, Ask the Crowd). It is built with plain HTML, CSS and JavaScript, so there is no server, no account, no build step and no internet connection needed. Download the folder, open `index.html`, play.
+TASQ is a browser quiz for people learning or brushing up on **AI and machine-learning fundamentals**. You get a 50-question test with a ticking clock, a lives system, a game-show presenter and three lifelines (50:50, Phone a Friend, Ask the Crowd). It is built with plain HTML, CSS and JavaScript, so there is no server, no account, no build step and no internet connection needed.
 
 <a id="play-online"></a>
 
@@ -47,7 +47,7 @@ You don't have to download anything to try TASQ. The hosted demo lets you play s
 
 ## 🎯 What is it?
 
-The question bank follows the kind of material found in AI specialist certification curricula (including the Pearson IT certificate), grouped into four areas:
+The question bank follows the kind of material found in AI specialist certification recommended curricula (like the Pearson IT Specialist - AI certificate), grouped into four areas:
 
 | Topic | What you get tested on |
 |---|---|
